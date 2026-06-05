@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.container{
+    margin: 0 auto;
+    padding: 0 80px;
+}
+.header{
+    max-width: 1440px;
+    background-color: #2B3844;
+}
+.nav{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.logo{
+    font-size: 24px;
+    font-weight: 800;
+}
+.input{
+    width: 480px;
+    height: 56px;
+    background-color: #2B3844;
+}
+@media (max-width:1080px) {
+    .container{
+        padding: 0 34px;
+    }
+    .logo{
+        font-size: 18px;
+    }
+    .darkBtn{
+        font-size: 18px;
+    }
+    .input{
+        width: 100%;
+        height: 100px;
+    }
+    .section{
+       height: 3225px;
+       background-color: #3B3844;
+       
+    }
+    
+    .card{
+       
+          background-color: #2B3844;
+        justify-content: space-between;
+    
+    }
+}
+@media (max-width:768px) {
+    .container{
+        padding: 0 16px;
+    }
+    .logo{
+        font-size: 14px;
+    }
+    .input{
+        height: 48px;
+    }
+    .darkBtn{
+        font-size: 12px;
+    }
+        .section{
+        height: 3225px;
+      
+    }
+    .card{
+       background-color: #2B3844;
+        justify-content: center;
+
+    }
+}
+.section{
+       max-width: 1440px;
+       height: 944px;
+    background-color: #2B3844;
+}
+.card{
+    display :flex;
+    flex-wrap: wrap;
+    padding-top: 48px;
+    gap: 70px;
+    
+
+}
+.kartochki{
+    width: 264px;
+    height: 250px;
+    background-color: #3B3844;
+}
+.i2{
+    margin-top: 161px;
+}
+.kartochki h2{
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+}
